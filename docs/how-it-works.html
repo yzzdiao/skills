@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; min-height: 1620px;
+    font-family: "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+    background: #0f172a;
+    color: #e8eefc;
+    padding: 64px 64px 48px;
+    display: flex; flex-direction: column;
+  }
+  .top { display: flex; align-items: center; gap: 28px; }
+  .logo {
+    width: 104px; height: 104px; border-radius: 26px;
+    background: linear-gradient(145deg, #34d399, #0ea5e9);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 56px; flex: none;
+  }
+  h1 { font-size: 58px; letter-spacing: 1px; line-height: 1.15; }
+  .sub { font-size: 30px; color: #93a4c3; margin-top: 10px; }
+  .lead {
+    margin-top: 38px; font-size: 33px; line-height: 1.55; color: #dbe7ff;
+    background: rgba(52, 211, 153, .1); border-left: 8px solid #34d399;
+    border-radius: 18px; padding: 28px 34px;
+  }
+  .lead b { color: #34d399; }
+  .card {
+    margin-top: 32px; background: #17233d; border-radius: 30px; padding: 34px 40px;
+    border: 2px solid #253556;
+  }
+  .step { display: inline-flex; align-items: center; gap: 14px; font-size: 30px; font-weight: 700; color: #7dd3fc; }
+  .num {
+    width: 52px; height: 52px; border-radius: 50%; background: #0ea5e9; color: #06213a;
+    display: inline-flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 900;
+  }
+  .card h2 { font-size: 42px; margin: 14px 0 16px; }
+  .card p { font-size: 32px; line-height: 1.6; color: #c4d3ee; }
+  .card p + p { margin-top: 12px; }
+  .hl { color: #fbbf24; font-weight: 700; }
+  .hl2 { color: #34d399; font-weight: 700; }
+
+  .tree { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 6px; }
+  .row { display: flex; align-items: center; gap: 20px; font-size: 31px; }
+  .tag {
+    flex: none; width: 230px; text-align: center; padding: 10px 0; border-radius: 14px;
+    font-size: 27px; font-weight: 700;
+  }
+  .t1 { background: #34d399; color: #04281c; }
+  .t2 { background: #38bdf8; color: #04243a; }
+  .t3 { background: #fbbf24; color: #3b2600; }
+  .t4 { background: #a78bfa; color: #23104d; }
+  .row span { color: #c4d3ee; }
+
+  .flow { display: flex; align-items: stretch; gap: 12px; margin-top: 10px; }
+  .node {
+    flex: 1; background: #0f172a; border: 2px solid #2b3d63; border-radius: 20px;
+    padding: 20px 10px; text-align: center; font-size: 27px; line-height: 1.45;
+    display: flex; flex-direction: column; justify-content: center; gap: 8px;
+  }
+  .node em { font-style: normal; font-size: 24px; color: #8aa0c4; }
+  .arrow { display: flex; align-items: center; font-size: 36px; color: #34d399; font-weight: 900; }
+  .foot {
+    margin-top: auto; padding-top: 34px; display: flex; justify-content: space-between; align-items: center;
+    font-size: 30px; color: #7f93b5;
+  }
+  .foot b { color: #34d399; font-size: 34px; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="logo">🧰</div>
+    <div>
+      <h1>我的 Skills 仓库</h1>
+      <div class="sub">github.com/yzzdiao/skills · AI 的工作手册都放这儿</div>
+    </div>
+  </div>
+
+  <div class="lead">
+    一句话：<b>Skill = 给 AI 的岗位操作手册。</b><br>
+    AI 每次对话都像新来的同事，技能就是提前写好的说明书——一提名字，它直接照做，不用每次重新教。
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="num">1</span>为什么要有 Skill？</div>
+    <h2>把「教过一遍的事」存下来</h2>
+    <p>没技能时：每次都得从头解释背景、步骤、哪里容易翻车，AI 还时好时坏。</p>
+    <p>有技能后：<span class="hl">写一次，永久复用</span>；下次只说触发词（如「设计总师」「自建域名邮箱」），AI 按手册稳定执行。</p>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="num">2</span>一个技能长什么样？</div>
+    <div class="tree">
+      <div class="row"><div class="tag t1">SKILL.md</div><span>说明书本体（必填）：<b>什么时候用 + 怎么做</b></span></div>
+      <div class="row"><div class="tag t2">references/</div><span>厚内容放这：参考手册、排障清单、细节文档</span></div>
+      <div class="row"><div class="tag t3">scripts/</div><span>现成脚本：一条命令搞定重复动作</span></div>
+      <div class="row"><div class="tag t4">assets/</div><span>模板、示例图等配套素材（可选）</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="num">3</span>以后怎么运转？</div>
+    <div class="flow">
+      <div class="node">你说<br><em>「做个 XX 技能」</em></div>
+      <div class="arrow">→</div>
+      <div class="node">我写好<br><em>说明书 + 附件</em></div>
+      <div class="arrow">→</div>
+      <div class="node">放进 skills/<br><em>提交并推 GitHub</em></div>
+      <div class="arrow">→</div>
+      <div class="node">说触发词就用<br><em>换别的工具也能用</em></div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div>一个文件夹 = 一个技能 · 命名用<b>英文短横线</b></div>
+  </div>
+</body>
+</html>
