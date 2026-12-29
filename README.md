@@ -42,6 +42,7 @@ skills/
 | [visual-teaching-playbook](skills/visual-teaching-playbook/SKILL.md) | 「图文教学」写法八件套：结论前置、问题式标题、对比表格、结构图、选项卡收尾 | “用图文讲”“教我 / 带我学 / 讲清楚” |
 | [web-app-design-master](skills/web-app-design-master/SKILL.md) | 设计总师：14 本设计手册总入口（Mobbin / UI Garage / Dribbble / Behance / M3 / NN-g / Apple HIG / Fluent 2 / AntD Mobile / Vant / Tailwind 等） | “设计总师”“用你学过的所有设计知识”“帮我设计/评审” |
 | [windows-app-deploy](skills/windows-app-deploy/SKILL.md) | 在 Windows 上把 GitHub 项目装到 D 盘等指定盘符并创建桌面快捷方式；官方包优先、签名校验、静默安装、快捷方式排查 | “把 github 上 XXX 部署到 D 盘” |
+| [skill-publish](skills/skill-publish/SKILL.md) | 本仓库的自动发布规则：每次新建或改动任何 Skill，收尾自动 push 到 `yzzdiao/skills` 并同步 README 清单 | “做个技能 / 改一下某 Skill”（每次做完技能自动触发） |
 
 ---
 
